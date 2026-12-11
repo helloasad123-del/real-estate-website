@@ -1,0 +1,777 @@
+/* ==========================================================================
+   DECOR VISTA — COMPLETE SERVICE PAGE STYLES
+   Strictly scoped to body.dv-service-page so Homepage, About, Pricing,
+   Header, Footer, and global styles remain completely untouched.
+   ========================================================================== */
+
+body.dv-service-page {
+  background-color: #F8F6F1;
+  --primary: #202918;
+  --muted: #34402C;
+  --secondary: #A5A89E;
+  --white: #FFFFFF;
+  --border--default: #4B5243;
+  --border--light: #CCCBC2;
+  --gray--100: #A1A49A;
+  --gray--400: #646662;
+  --gray--50: #EDE9DF;
+  --background--body: #F8F6F1;
+}
+
+/* SECTION 1 — SERVICE INTRODUCTION & TICKER */
+body.dv-service-page .section.service-banner {
+  padding-top: 175px;
+  padding-bottom: 100px;
+}
+
+body.dv-service-page .service-banner-content {
+  display: flex;
+  flex-direction: column;
+  grid-row-gap: 105px;
+}
+
+body.dv-service-page .service-banner-title-description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  grid-row-gap: 20px;
+}
+
+body.dv-service-page h1.service-banner-title {
+  font-family: 'Bayon', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #202918;
+  font-size: 100px;
+  line-height: 100px;
+  letter-spacing: 0;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+body.dv-service-page .service-banner-description {
+  font-family: 'Poppins', sans-serif;
+  color: #202918;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.2px;
+  margin: 0;
+}
+
+body.dv-service-page .service-banner-ticker {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+body.dv-service-page .service-banner-ticker-content {
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  will-change: transform;
+  animation: dvServiceTicker 36s linear infinite;
+}
+
+body.dv-service-page .service-banner-ticker:hover .service-banner-ticker-content {
+  animation-play-state: paused;
+}
+
+@keyframes dvServiceTicker {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+body.dv-service-page .service-banner-inner-ticker {
+  display: flex;
+  align-items: center;
+  flex: none;
+}
+
+body.dv-service-page .service-banner-ticker-image-wrapper {
+  width: 422px;
+  height: 392px;
+  max-width: 422px;
+  margin-right: 16px;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  overflow: hidden;
+  flex: none;
+}
+
+body.dv-service-page .service-banner-ticker-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-service-page .service-banner-ticker-image-wrapper:hover .service-banner-ticker-image {
+  transform: scale(1.04);
+}
+
+/* SECTION 2 — TRUST STATEMENT & STATISTICS */
+body.dv-service-page .section.trust-section {
+  padding-top: 0;
+  padding-bottom: 100px;
+}
+
+body.dv-service-page .trust-section-title-wrapper {
+  width: 100%;
+  max-width: 764px;
+  margin: 0 auto 140px;
+  text-align: center;
+}
+
+body.dv-service-page h2.trust-section-title {
+  font-family: 'Bayon', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+  color: #202918;
+  margin: 0;
+}
+
+body.dv-service-page .trust-section-title-span {
+  color: #A1A49A;
+}
+
+body.dv-service-page .trust-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 360px;
+}
+
+body.dv-service-page .trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  align-items: end;
+}
+
+body.dv-service-page .trust-single {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  grid-row-gap: 12px;
+}
+
+body.dv-service-page .trust-graph {
+  background-color: #202918;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  transform-origin: bottom center;
+  transform: scaleY(0.18);
+  opacity: 0;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+
+body.dv-service-page .trust-graph.one {
+  height: 150px;
+}
+
+body.dv-service-page .trust-graph.two {
+  height: 288px;
+  transition-delay: 80ms;
+}
+
+body.dv-service-page .trust-graph.three {
+  height: 205px;
+  transition-delay: 160ms;
+}
+
+body.dv-service-page .trust-graph.four {
+  height: 107px;
+  transition-delay: 240ms;
+}
+
+body.dv-service-page .trust-content.is-revealed .trust-graph {
+  transform: scaleY(1);
+  opacity: 1;
+}
+
+body.dv-service-page .trust-graph-line {
+  background-color: #34402C;
+  border-radius: 100px;
+  width: 100%;
+  height: 20px;
+  margin-bottom: 20px;
+}
+
+body.dv-service-page .trust-graph-title-wrapper {
+  padding-left: 12px;
+}
+
+body.dv-service-page .trust-graph-title {
+  font-family: 'Poppins', sans-serif;
+  color: #FFFFFF;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+
+body.dv-service-page .trust-number {
+  font-family: 'Bayon', sans-serif;
+  color: #202918;
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+}
+
+/* SECTION 3 & 4 — OUR EXPERTISE & VISION */
+body.dv-service-page .section.our-expertise {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+body.dv-service-page .our-expertise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-column-gap: 55px;
+  grid-row-gap: 24px;
+  align-items: start;
+}
+
+body.dv-service-page .our-expertise-single.right-side {
+  display: flex;
+  flex-direction: column;
+  grid-row-gap: 80px;
+}
+
+body.dv-service-page .our-expertise-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+body.dv-service-page .our-expertise-image-wrapper.mb24 {
+  margin-bottom: 24px;
+}
+
+body.dv-service-page .our-expertise-image {
+  width: 100%;
+  aspect-ratio: 644 / 638;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.06);
+  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-service-page .our-expertise-image-wrapper.is-revealed .our-expertise-image {
+  transform: scale(1);
+}
+
+body.dv-service-page .our-expertise-image-shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #F8F6F1;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 1;
+  transition: height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease 0.65s;
+}
+
+body.dv-service-page .our-expertise-image-wrapper.is-revealed .our-expertise-image-shape {
+  height: 0%;
+  opacity: 0;
+}
+
+body.dv-service-page .our-expertise-description {
+  font-family: 'Poppins', sans-serif;
+  color: #202918;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.24px;
+  margin: 0;
+}
+
+body.dv-service-page .our-expertise-title-description {
+  margin-bottom: 40px;
+}
+
+body.dv-service-page h2.our-expertise-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  color: #202918;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.24px;
+  margin: 0 0 12px 0;
+}
+
+body.dv-service-page .our-expertise-description-text {
+  font-family: 'Poppins', sans-serif;
+  color: #646662;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.16px;
+  margin: 0;
+}
+
+/* SECTION 5 — OUR SERVICES */
+body.dv-service-page .section.our-services {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+body.dv-service-page .our-services-title-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+  gap: 24px;
+}
+
+body.dv-service-page .our-services h2.section-title {
+  font-family: 'Bayon', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #202918;
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+  margin: 0;
+}
+
+body.dv-service-page .our-services-description-wrapper {
+  width: 100%;
+  max-width: 516px;
+}
+
+body.dv-service-page .section-description.services-main {
+  font-family: 'Poppins', sans-serif;
+  color: #202918;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.18px;
+  margin: 0;
+}
+
+body.dv-service-page .services-single.main {
+  background-color: #FFFFFF;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: sticky;
+  top: 100px;
+}
+
+/* Override global style.css:12942 white color so titles are sharp dark olive on white cards */
+body.dv-service-page .our-services .services-card-name-wrapper a,
+body.dv-service-page .our-services a.services-card-name.color-change {
+  color: #202918 !important;
+  font-family: 'Bayon', sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 52px !important;
+  line-height: 60px !important;
+  letter-spacing: -1.04px !important;
+  text-transform: uppercase !important;
+  text-decoration: none !important;
+  transition: color 0.25s ease !important;
+}
+
+body.dv-service-page .our-services a.services-card-name.color-change:hover {
+  color: #34402C !important;
+}
+
+body.dv-service-page .services-card-name.one {
+  max-width: 240px;
+}
+
+body.dv-service-page .services-description.color-change {
+  color: #202918;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.18px;
+}
+
+body.dv-service-page .services-features-name.color-change {
+  background-color: #F8F6F1;
+  color: #202918;
+}
+
+body.dv-service-page .our-services .services-image-wrapper {
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 354px;
+  width: 100%;
+}
+
+body.dv-service-page .our-services .services-image {
+  width: 100%;
+  aspect-ratio: 354 / 313;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-service-page .our-services .services-single.main:hover .services-image {
+  transform: scale(1.05);
+}
+
+/* SECTION 6 & 7 — DESIGN PROCESS & WORK IMAGE */
+body.dv-service-page .section.work-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+body.dv-service-page .work-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  grid-column-gap: 24px;
+}
+
+body.dv-service-page .work-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  grid-row-gap: 16px;
+  width: 100%;
+  max-width: 477px;
+}
+
+body.dv-service-page .work-card {
+  background-color: #202918;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 328px;
+  padding: 32px;
+  box-sizing: border-box;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-service-page .work-card:hover {
+  transform: translateY(-3px);
+}
+
+body.dv-service-page .work-card-number {
+  font-family: 'Poppins', sans-serif;
+  color: #FFFFFF;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+  letter-spacing: -0.24px;
+}
+
+body.dv-service-page h2.work-card-title {
+  font-family: 'Bayon', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #FFFFFF !important;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+  margin: 0 0 10px 0;
+}
+
+body.dv-service-page .work-card-description {
+  font-family: 'Poppins', sans-serif;
+  color: #A1A49A;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.16px;
+  margin: 0;
+}
+
+body.dv-service-page .work-card-image-wrapper {
+  position: sticky;
+  top: 100px;
+  width: 100%;
+  max-width: 843px;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  overflow: hidden;
+}
+
+body.dv-service-page .work-card-image {
+  width: 100%;
+  aspect-ratio: 843 / 638;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.06);
+  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-service-page .work-card-image-wrapper.is-revealed .work-card-image {
+  transform: scale(1);
+}
+
+body.dv-service-page .work-card-image-shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #F8F6F1;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 1;
+  transition: height 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease 0.65s;
+}
+
+body.dv-service-page .work-card-image-wrapper.is-revealed .work-card-image-shape {
+  height: 0%;
+  opacity: 0;
+}
+
+/* SECTION 9 — HONEST CONTACT FORM FEEDBACK (NO FAKE SUCCESS) */
+body.dv-service-page .dv-service-form-feedback {
+  margin-top: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: #202918;
+  text-align: center;
+  min-height: 20px;
+}
+
+body.dv-service-page .dv-service-form-feedback.is-error {
+  color: #9A2B2B;
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  body.dv-service-page .service-banner-ticker-content {
+    animation: none !important;
+  }
+  body.dv-service-page .trust-graph,
+  body.dv-service-page .our-expertise-image,
+  body.dv-service-page .our-expertise-image-shape,
+  body.dv-service-page .work-card-image,
+  body.dv-service-page .work-card-image-shape,
+  body.dv-service-page .our-services .services-image {
+    transition: none !important;
+    transform: none !important;
+  }
+  body.dv-service-page .trust-graph {
+    opacity: 1 !important;
+  }
+  body.dv-service-page .our-expertise-image-shape,
+  body.dv-service-page .work-card-image-shape {
+    height: 0% !important;
+  }
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media screen and (max-width: 991px) {
+  body.dv-service-page .service-banner-content {
+    grid-row-gap: 48px;
+  }
+  body.dv-service-page h1.service-banner-title {
+    font-size: 72px;
+    line-height: 76px;
+  }
+  body.dv-service-page .service-banner-ticker-image-wrapper {
+    width: 240px;
+    max-width: 240px;
+    height: 223px;
+    margin-right: 10px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+  }
+  body.dv-service-page .trust-section-title-wrapper {
+    max-width: 600px;
+    margin-bottom: 50px;
+  }
+  body.dv-service-page .trust-content {
+    min-height: 240px;
+  }
+  body.dv-service-page .trust-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 10px;
+  }
+  body.dv-service-page .trust-graph.one {
+    height: 140px;
+  }
+  body.dv-service-page .trust-graph.two {
+    height: 240px;
+  }
+  body.dv-service-page .trust-graph.three {
+    height: 180px;
+  }
+  body.dv-service-page .trust-number {
+    font-size: 62px;
+    line-height: 68px;
+    letter-spacing: -1.6px;
+  }
+  body.dv-service-page .our-expertise-grid {
+    grid-column-gap: 16px;
+  }
+  body.dv-service-page .our-expertise-single.right-side {
+    grid-row-gap: 40px;
+  }
+  body.dv-service-page .our-expertise-image-wrapper {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+  }
+  body.dv-service-page .our-services-title-wrapper {
+    flex-direction: column;
+    text-align: center;
+    grid-row-gap: 12px;
+    margin-bottom: 50px;
+  }
+  body.dv-service-page .our-services h2.section-title {
+    font-size: 62px;
+    line-height: 68px;
+  }
+  body.dv-service-page .services-single.main {
+    flex-direction: column;
+    grid-row-gap: 20px;
+    padding: 24px;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+  }
+  body.dv-service-page .our-services .services-card-name-wrapper a,
+  body.dv-service-page .our-services a.services-card-name.color-change {
+    font-size: 38px !important;
+    line-height: 44px !important;
+  }
+  body.dv-service-page .work-content {
+    grid-column-gap: 16px;
+  }
+  body.dv-service-page .work-card {
+    min-height: auto;
+    grid-row-gap: 40px;
+    padding: 20px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body.dv-service-page .section.service-banner {
+    padding-top: 130px;
+    padding-bottom: 60px;
+  }
+  body.dv-service-page h1.service-banner-title {
+    font-size: 56px;
+    line-height: 60px;
+  }
+  body.dv-service-page .service-banner-description {
+    max-width: 400px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  body.dv-service-page .service-banner-ticker-image-wrapper {
+    width: 180px;
+    max-width: 180px;
+    height: 167px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+  body.dv-service-page .section.trust-section,
+  body.dv-service-page .section.our-expertise,
+  body.dv-service-page .section.our-services,
+  body.dv-service-page .section.work-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  body.dv-service-page .section.trust-section {
+    padding-top: 0;
+  }
+  body.dv-service-page .trust-section-title-wrapper {
+    max-width: 500px;
+    margin-bottom: 40px;
+  }
+  body.dv-service-page .trust-graph-line {
+    height: 10px;
+    margin-bottom: 12px;
+  }
+  body.dv-service-page .trust-graph-title-wrapper {
+    padding-left: 0;
+  }
+  body.dv-service-page .our-expertise-grid {
+    grid-template-columns: 1fr;
+  }
+  body.dv-service-page .our-expertise-title-description {
+    margin-bottom: 20px;
+  }
+  body.dv-service-page .services-single.main {
+    position: static;
+  }
+  body.dv-service-page .our-services .services-image-wrapper {
+    max-width: 100%;
+  }
+  body.dv-service-page .work-content {
+    flex-direction: column;
+    grid-row-gap: 16px;
+  }
+  body.dv-service-page .work-card-wrapper {
+    max-width: 100%;
+  }
+  body.dv-service-page .work-card-image-wrapper {
+    position: relative;
+    top: auto;
+    max-width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  body.dv-service-page h1.service-banner-title {
+    font-size: 42px;
+    line-height: 46px;
+    max-width: 310px;
+  }
+  body.dv-service-page .service-banner-ticker-image-wrapper {
+    width: 120px;
+    max-width: 120px;
+    height: 112px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  body.dv-service-page h2.trust-section-title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+  body.dv-service-page .trust-grid {
+    grid-column-gap: 8px;
+  }
+  body.dv-service-page .trust-graph.one { height: 120px; }
+  body.dv-service-page .trust-graph.two { height: 180px; }
+  body.dv-service-page .trust-graph.three { height: 150px; }
+  body.dv-service-page .trust-graph.four { height: 80px; }
+  body.dv-service-page .trust-graph-title {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  body.dv-service-page .trust-number {
+    font-size: 38px;
+    line-height: 42px;
+    letter-spacing: -0.8px;
+  }
+  body.dv-service-page .our-services h2.section-title {
+    font-size: 46px;
+    line-height: 50px;
+    letter-spacing: -1.2px;
+  }
+  body.dv-service-page .our-services .services-card-name-wrapper a,
+  body.dv-service-page .our-services a.services-card-name.color-change {
+    font-size: 28px !important;
+    line-height: 34px !important;
+  }
+}

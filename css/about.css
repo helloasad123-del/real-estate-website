@@ -1,0 +1,548 @@
+/* ==========================================================================
+   DECOR VISTA — COMPLETE ABOUT PAGE STYLES
+   Strictly scoped to body.dv-about-page so Homepage, Pricing, Services, FAQ,
+   global CSS, and shared containers remain completely untouched.
+   ========================================================================== */
+
+body.dv-about-page {
+  background-color: #F8F6F1;
+  --primary: #202918;
+  --muted: #34402C;
+  --secondary: #A5A89E;
+  --white: #FFFFFF;
+  --border--default: #4B5243;
+  --border--light: #CCCBC2;
+  --gray--100: #A1A49A;
+  --gray--400: #646662;
+  --gray--50: #EDE9DF;
+  --background--body: #F8F6F1;
+}
+
+/* SECTION 1 — ABOUT HERO */
+body.dv-about-page .section.about-us-banner {
+  padding-top: 175px;
+  padding-bottom: 100px;
+}
+
+body.dv-about-page .about-us-banner-grid {
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+}
+
+body.dv-about-page .about-us-banner-typography {
+  background-color: #202918;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body.dv-about-page .about-us-banner-author-image {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid #202918;
+}
+
+body.dv-about-page .about-us-banner-author-text {
+  color: #A1A49A;
+}
+
+body.dv-about-page h1.about-us-banner-title {
+  color: #FFFFFF;
+  font-family: 'Bayon', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: 100px;
+  line-height: 100px;
+  letter-spacing: 0;
+  margin-bottom: 16px;
+}
+
+body.dv-about-page .about-us-banner-description {
+  color: #A1A49A;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.18px;
+}
+
+body.dv-about-page .about-us-banner-image-wrap {
+  min-height: 618px;
+}
+
+body.dv-about-page .about-us-banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+body.dv-about-page .about-us-banner-image-shape {
+  background-color: #202918;
+  height: 100%;
+  transition: height 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+  pointer-events: none;
+}
+
+body.dv-about-page .about-us-banner-image-wrap.is-revealed .about-us-banner-image-shape {
+  height: 0%;
+}
+
+/* SECTION 2 — MISSION & COUNTERS */
+body.dv-about-page h2.our-mission-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  text-transform: none;
+  color: #202918;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+}
+
+body.dv-about-page .our-mission-subtitle,
+body.dv-about-page .our-mission-description-text {
+  color: #202918;
+}
+
+body.dv-about-page .summery-counter-wrap {
+  height: 82px;
+  display: inline-flex;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+body.dv-about-page .single-counter-wrap.dv-counter-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: auto;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  transition: transform 1.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-about-page h2.number-digit {
+  font-family: 'Bayon', sans-serif !important;
+  font-weight: 400 !important;
+  color: #202918 !important;
+  font-size: 82px !important;
+  line-height: 82px !important;
+  height: 82px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+body.dv-about-page .our-mission-counter-line {
+  background-color: #CCCBC2;
+}
+
+body.dv-about-page .our-mission-image-left-content {
+  background-image: url("../assets/images/693ec79eea7c601f42a1980b_Our Mission Image Left Content Bg.jpg");
+}
+
+body.dv-about-page .our-mission-card-image {
+  height: 110px;
+  object-fit: cover;
+  display: block;
+}
+
+body.dv-about-page .our-mission-image {
+  height: 195px;
+  object-fit: cover;
+  display: block;
+}
+
+/* SECTION 3 — OUR JOURNEY OF DESIGN EVOLUTION TIMELINE */
+body.dv-about-page .history-section-title,
+body.dv-about-page h2.history-typography-details-title {
+  color: #202918;
+}
+
+body.dv-about-page .history-section-title {
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+}
+
+body.dv-about-page .history-typography-single .history-typography-icon-wrapper {
+  background-color: #70726D;
+  transition: background-color 0.35s ease;
+}
+
+body.dv-about-page .history-typography-single .history-typography-date-text,
+body.dv-about-page .history-typography-single .history-typography-details-title,
+body.dv-about-page .history-typography-single .history-typography-details-description {
+  color: #70726D;
+  transition: color 0.35s ease;
+}
+
+body.dv-about-page .history-typography-single .history-typography-date-circle {
+  background-color: #70726D;
+  transition: background-color 0.35s ease;
+}
+
+body.dv-about-page .history-typography-single.is-active .history-typography-icon-wrapper {
+  background-color: #202918;
+}
+
+body.dv-about-page .history-typography-single.is-active .history-typography-date-text,
+body.dv-about-page .history-typography-single.is-active .history-typography-details-title,
+body.dv-about-page .history-typography-single.is-active .history-typography-details-description {
+  color: #202918;
+}
+
+body.dv-about-page .history-typography-single.is-active .history-typography-date-circle {
+  background-color: #202918;
+}
+
+body.dv-about-page .history-line-wrapper {
+  background-color: #CCCBC2;
+  min-height: 760px;
+  height: calc(100% - 120px);
+}
+
+body.dv-about-page .history-active-line {
+  background-color: #202918;
+  height: 8%;
+  max-height: 100%;
+  transition: height 0.14s linear;
+}
+
+/* SECTION 4 — OUR CORE VALUES (6 CARDS) */
+body.dv-about-page .about-core-values-wrapper {
+  background-color: #202918;
+  border-radius: 24px;
+}
+
+body.dv-about-page h2.section-title.about-core-values {
+  color: #FFFFFF;
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+}
+
+body.dv-about-page .section-description.color-change.about-core-values {
+  color: #A1A49A;
+}
+
+body.dv-about-page .about-core-values-card {
+  background-color: #34402C;
+  transition: none;
+  box-shadow: none;
+}
+
+body.dv-about-page .about-core-values-card-icon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+body.dv-about-page .core-card-description {
+  color: #A5A89E;
+}
+
+/* SECTION 5 & 6 — THE DIFFERENCE IS IN THE DETAILS & OUR IMPACT */
+body.dv-about-page h2.section-title.our-impact {
+  color: #202918;
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+}
+
+body.dv-about-page .our-impact-card.last {
+  background-color: #202918;
+}
+
+body.dv-about-page .impact-value-active-line {
+  background-color: #202918;
+  width: 0%;
+  transition: width 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-about-page .impact-value-active-line.is-animated {
+  width: 50%;
+}
+
+body.dv-about-page .impact-value-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #EDE9DF;
+}
+
+body.dv-about-page .square-icon-wrapper {
+  background-color: #202918;
+}
+
+body.dv-about-page .square-icon {
+  width: 44px;
+  height: 44px;
+  display: block;
+}
+
+/* SECTION 7 — OUR FOCUS (4 INTERACTIVE ACCORDION STRIPS + FRAMED PHOTO) */
+body.dv-about-page .section.focus h2.section-title.mb20px {
+  color: #202918;
+  font-size: 82px;
+  line-height: 90px;
+  letter-spacing: -2.46px;
+}
+
+body.dv-about-page .our-focus-image-wrapper {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+  box-shadow: 0 18px 40px rgba(32, 41, 24, 0.08);
+}
+
+body.dv-about-page .our-focus-image-wrapper.is-switching {
+  transform: rotate(-6deg) scale(0.985);
+}
+
+body.dv-about-page .focus-image {
+  width: 100%;
+  height: 375px;
+  object-fit: cover;
+  display: block;
+}
+
+body.dv-about-page .focus-card {
+  outline: none;
+  transition: width 0.48s cubic-bezier(0.22, 1, 0.36, 1), flex-basis 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body.dv-about-page .focus-card:focus-visible {
+  outline: 2px solid #202918;
+  outline-offset: -2px;
+}
+
+@media screen and (min-width: 992px) {
+  body.dv-about-page .focus-card {
+    width: 74px;
+    flex: 0 0 74px;
+    padding: 16px 0;
+  }
+
+  body.dv-about-page .focus-card.is-active {
+    width: 542px;
+    flex: 0 0 542px;
+    padding: 16px 32px 98px;
+  }
+
+  body.dv-about-page .focus-card .focus-card-typography {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.28s ease;
+  }
+
+  body.dv-about-page .focus-card.is-active .focus-card-typography {
+    opacity: 1;
+    pointer-events: auto;
+    transition: opacity 0.35s ease 0.14s;
+  }
+
+  body.dv-about-page .focus-card .focus-card-single {
+    display: flex;
+    opacity: 1;
+    transition: opacity 0.2s ease;
+  }
+
+  body.dv-about-page .focus-card.is-active .focus-card-single {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+/* SECTION 8 — OUR TEAM MEMBERS (4 PORTRAIT CARDS WITH 1.1X HOVER ZOOM) */
+body.dv-about-page .team-members-wrapper {
+  background-color: #202918;
+  border-radius: 24px;
+}
+
+body.dv-about-page .team-members-wrapper h2.section-title.color-change {
+  color: #FFFFFF;
+  font-size: 82px;
+  line-height: 90px;
+}
+
+body.dv-about-page .team-members-image-wrapper {
+  height: 314px;
+  overflow: hidden;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+}
+
+body.dv-about-page .team-member-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transform: scale(1);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+body.dv-about-page .team-members-single:hover .team-member-image {
+  transform: scale(1.1);
+}
+
+body.dv-about-page .team-member-name {
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+body.dv-about-page .team-member-bio {
+  color: #A1A49A;
+}
+
+/* REUSE CTA DARK BACKGROUND & BUTTONS CLEANLY */
+body.dv-about-page #cta .cta-form-button {
+  background-color: #202918;
+}
+
+/* RESPONSIVE ADJUSTMENTS (LAPTOP / TABLET / MOBILE) */
+@media screen and (max-width: 1279px) {
+  body.dv-about-page h1.about-us-banner-title {
+    font-size: 82px;
+    line-height: 86px;
+  }
+  body.dv-about-page .about-us-banner-typography {
+    padding: 72px 36px;
+  }
+  body.dv-about-page .our-focus-image-wrapper {
+    max-width: 300px;
+  }
+  body.dv-about-page .focus-wrapper {
+    max-width: calc(100% - 330px);
+  }
+  body.dv-about-page .focus-card.is-active {
+    width: calc(100% - 222px);
+    flex: 1 1 auto;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  body.dv-about-page .section.about-us-banner {
+    padding-top: 120px;
+    padding-bottom: 70px;
+  }
+  body.dv-about-page .about-us-banner-grid {
+    grid-template-columns: 1fr;
+  }
+  body.dv-about-page h1.about-us-banner-title {
+    font-size: 72px;
+    line-height: 76px;
+  }
+  body.dv-about-page .about-us-banner-image-wrap {
+    min-height: 460px;
+  }
+  body.dv-about-page .summery-counter-wrap {
+    height: 62px;
+  }
+  body.dv-about-page h2.number-digit {
+    font-size: 62px !important;
+    line-height: 62px !important;
+    height: 62px !important;
+  }
+  body.dv-about-page .history-section-title,
+  body.dv-about-page h2.section-title.about-core-values,
+  body.dv-about-page h2.section-title.our-impact,
+  body.dv-about-page .section.focus h2.section-title.mb20px,
+  body.dv-about-page .team-members-wrapper h2.section-title.color-change {
+    font-size: 62px;
+    line-height: 70px;
+    letter-spacing: -1.2px;
+  }
+  body.dv-about-page .section-title-wrapper.our-focus {
+    margin-bottom: 60px;
+  }
+  body.dv-about-page .focus-wrapper {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    border: none;
+  }
+  body.dv-about-page .focus-card {
+    width: 100%;
+    flex: none;
+    padding: 20px;
+    min-height: auto;
+    cursor: default;
+  }
+  body.dv-about-page .focus-card .focus-card-typography {
+    display: block;
+    opacity: 1;
+  }
+  body.dv-about-page .focus-card .focus-card-single {
+    display: none;
+  }
+  body.dv-about-page .team-members-image-wrapper {
+    height: 290px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  body.dv-about-page h1.about-us-banner-title {
+    font-size: 60px;
+    line-height: 66px;
+  }
+  body.dv-about-page .summery-counter-wrap {
+    height: 38px;
+  }
+  body.dv-about-page h2.number-digit {
+    font-size: 38px !important;
+    line-height: 38px !important;
+    height: 38px !important;
+  }
+  body.dv-about-page .history-section-title,
+  body.dv-about-page h2.section-title.about-core-values,
+  body.dv-about-page h2.section-title.our-impact,
+  body.dv-about-page .section.focus h2.section-title.mb20px,
+  body.dv-about-page .team-members-wrapper h2.section-title.color-change {
+    font-size: 46px;
+    line-height: 52px;
+    letter-spacing: -0.8px;
+  }
+  body.dv-about-page .about-us-banner-image-wrap {
+    min-height: 360px;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  body.dv-about-page .section.about-us-banner {
+    padding-top: 96px;
+    padding-bottom: 50px;
+  }
+  body.dv-about-page h1.about-us-banner-title {
+    font-size: 48px;
+    line-height: 54px;
+    max-width: 100%;
+  }
+  body.dv-about-page h2.our-mission-title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+  body.dv-about-page .history-section-title,
+  body.dv-about-page h2.section-title.about-core-values,
+  body.dv-about-page h2.section-title.our-impact,
+  body.dv-about-page .section.focus h2.section-title.mb20px,
+  body.dv-about-page .team-members-wrapper h2.section-title.color-change {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  body.dv-about-page .focus-wrapper {
+    grid-template-columns: 1fr;
+  }
+  body.dv-about-page .team-members-image-wrapper {
+    height: 314px;
+  }
+}
